@@ -6,6 +6,7 @@ description 'Allows players to set their vehicles on display for sale to other p
 version '1.0.0'
 
 shared_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     'config.lua',
     '@ascend-base/shared/locale.lua',
     'locales/en.lua',
@@ -34,3 +35,5 @@ files {
     'html/vue.min.js',
     'html/ui.js',
 }
+
+provide 'qb-vehiclesales'
